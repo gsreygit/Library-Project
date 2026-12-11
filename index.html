@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <button command="show-modal" commandfor="my-dialog" class="btn">Add a new entry?</button>
+        <dialog id="my-dialog">
+            <h1>Please fill out the new entry form.</h1>
+
+            <form method="get">
+
+                <div class="form-layout">
+                    <label for="title">Book Title</label>
+                    <input type="text" name="title" id="title">
+                </div>
+
+
+                <div class="form-layout">
+                    <label for="pages">Book Length</label>
+                    <input type="text" name="pages" id="pages">
+                </div>
+
+
+                <div class="form-layout">
+                    <label for="author">Book Author</label>
+                    <input type="text" name="author" id="author">
+                </div>
+
+                
+                <div class="form-layout" >
+                    <label for="status">Book Status</label>
+                    <div class="radio-container">
+                    <input type="radio" name="status" id="status" value="true">
+                    <label for="read">Read?</label>
+                    <input type="radio" name="status" id="status" value="false">
+                    <label for="not-read">Not read?</label>
+                    </div>
+                </div>
+
+                <button type="submit" command="close" commandfor="my-dialog" class="btn">Submit Entry</button>
+
+            </form>
+        </dialog>
+    </div>
+
+    <div class="card-container">
+
+    </div>
+
+
+
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
